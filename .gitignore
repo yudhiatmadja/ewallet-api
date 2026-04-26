@@ -1,0 +1,47 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Output build
+bin/
+build/
+dist/
+
+# Go workspace
+go.work
+go.work.sum
+
+# Dependency vendor (kalau ga dipakai)
+vendor/
+
+# Logs
+*.log
+
+# Environment files (SANGAT PENTING)
+.env
+.env.local
+.env.*.local
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test output
+*.out
+coverage/
+
+# Temporary files
+tmp/
+temp/
+
+# Air (hot reload Go)
+.air/
